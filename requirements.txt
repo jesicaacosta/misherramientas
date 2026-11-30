@@ -1,0 +1,9 @@
+customtkinter
+pymupdf
+pymupdf4llm
+mammoth
+beautifulsoup4
+markdownify
+pillow
+pytesseract
+# google-genai   # Gemini en standby
