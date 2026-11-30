@@ -3,6 +3,7 @@ from pathlib import Path
 from tkinter import messagebox
 import customtkinter as ctk
 from PIL import Image
+from tools.gemini_chat import GeminiChat
 
 import theme
 from splash import SplashScreen
@@ -21,6 +22,7 @@ TOOLS = [
     ("📐  Medidas de estampa", MedidasEstampa),
     ("🧩  Prompts", BibliotecaPrompts),
     ("✅  Checklist de prompts", ChecklistPrompts),
+    ("✨  Asistente Gemini", GeminiChat),
 ]
 
 
